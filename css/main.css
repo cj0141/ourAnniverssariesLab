@@ -214,7 +214,7 @@ nav a:hover {
   .video video,
   .video iframe,
   .video-poster {
-    max-height: 200px;
+    max-height: 900px;
   }
 }
 
@@ -226,4 +226,20 @@ nav a:hover {
     width: 100%;
     height: auto;
   }
+}
+
+.fullscreen-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 15px;
+  background-color: rgb(155, 35, 35);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+  width: 180px;
+}
+
+.fullscreen-btn:hover {
+  background-color: rgb(190, 50, 50);
 }
