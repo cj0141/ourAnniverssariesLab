@@ -229,15 +229,16 @@ nav a:hover {
 }
 
 .fullscreen-btn {
-  display: inline-block;
-  margin-top: 10px;
-  padding: 10px 15px;
-  background-color: rgb(155, 35, 35);
-  color: white;
-  text-decoration: none;
+  display: block;
+  width: 200px;
+  margin: 15px auto;
+  padding: 12px;
+  text-align: center;
+  background: rgb(155, 35, 35);
+  color: white !important;
   border-radius: 8px;
-  transition: 0.3s;
-  width: 180px;
+  text-decoration: none;
+  font-weight: bold;
 }
 
 .fullscreen-btn:hover {
