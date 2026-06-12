@@ -1,0 +1,229 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: rgba(30, 33, 41, 1);
+  color: white;
+}
+
+header {
+  width: 80%;
+  border-radius: 90px;
+  height: 75px;
+  background-color: rgb(155, 35, 35);
+  box-shadow: 0 1px 5px 2px rgb(28, 27, 27);
+  display: flex;
+  align-items: center;
+  padding: 0 2%;
+  margin-top: 10px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.container h2 {
+  font-size: 28px;
+  color: azure;
+  text-align: center;
+}
+
+/*nav*/
+.chose {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  margin: 0 15px;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  background-color: rgb(90, 81, 86);
+  color: rgb(255, 127, 163);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+/* Video  */
+.vid {
+  width: 90%;
+  max-width: 1200px;
+  margin: 30px auto;
+}
+
+.message {
+  width: auto;
+  margin-bottom: 20px;
+  
+}
+
+.message nav a {
+  font-size: 18px;
+  margin-right: 20px;
+}
+
+/* Video Layout */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 20px;
+}
+
+.video {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.video video {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 10px black;
+  height: auto;
+  max-height: 300px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.video video:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 127, 163, 0.7);
+}
+
+/* Texts */
+.caption {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #ddd;
+  font-style: italic;
+}
+
+.caption {
+  width: 300px;
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  text-align: center;
+}
+
+
+
+/*  Design */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .container h2 {
+    font-size: 24px;
+  }
+
+  nav a {
+    font-size: 16px;
+    margin: 0 10px;
+  }
+
+  .video video {
+    max-height: 250px;
+  }
+}
+
+/* Phones */
+@media (max-width: 600px) {
+  header {
+    height: auto;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px;
+    text-align: center;
+  }
+
+  .container h2 {
+    font-size: 20px;
+  }
+
+  .chose {
+    flex-direction: column;
+  }
+
+  nav a {
+    margin: 8px 0;
+    font-size: 16px;
+  }
+
+  .vid {
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  .video video {
+    max-height: 200px;
+  }
+}
+
+/* Google Drive Video Posters + Iframes */
+
+.video video,
+.video iframe,
+.video-poster {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px black;
+  object-fit: contain;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-poster {
+  cursor: pointer;
+  display: block;
+}
+
+.video video:hover,
+.video iframe:hover,
+.video-poster:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 127, 163, 0.7);
+}
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .video video,
+  .video iframe,
+  .video-poster {
+    max-height: 250px;
+  }
+}
+
+/* Phones */
+@media (max-width: 600px) {
+  .video video,
+  .video iframe,
+  .video-poster {
+    max-height: 200px;
+  }
+}
+
+@media (max-width: 600px) {
+  .video iframe,
+  .video video,
+  .video-poster {
+    aspect-ratio: 16 / 9;
+    width: 100%;
+    height: auto;
+  }
+}

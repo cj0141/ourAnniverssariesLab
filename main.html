@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anniversaries</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header>
+    <div class="chose">
+      <nav>
+        <a href="#">Our Anniversaries Lab</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="vid">
+      <div class="message">
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="messages.html">My Messages For Our Anniversary's</a>
+        </nav>
+      </div>
+
+      <!-- Video Gallery Grid -->
+      
+<div class="video-grid">
+
+  <div class="video">
+    <img
+      src="images/us1.jpeg"
+      class="video-poster"
+      alt="First Anniversary"
+      onclick="playVideo(this)"
+      data-video="https://drive.google.com/file/d/1qgTbpaJaaJEzjbguTTLt783Zrl3FHWQx/preview">
+    <p class="caption">💌 Our First Anniversary 💌</p>
+  </div>
+
+  <div class="video">
+    <img
+      src="images/2nd.jpg"
+      class="video-poster"
+      alt="Second Anniversary"
+      onclick="playVideo(this)"
+      data-video="https://drive.google.com/file/d/1XsnqKFlW-A8bvg2KL8OjhjHXxHukGtEM/preview">
+    <p class="caption">💌 Our Second Anniversary 💌</p>
+  </div>
+
+  <div class="video">
+    <img
+      src="images/us5.jpg"
+      class="video-poster"
+      alt="Third Anniversary"
+      onclick="playVideo(this)"
+      data-video="https://drive.google.com/file/d/19dx28VsQl3H0urI2AxQ0r99qq2Msh2in/preview">
+    <p class="caption">💌 Our Third Anniversary 💌</p>
+  </div>
+
+  <div class="video">
+    <img
+      src="images/us2.jpeg"
+      class="video-poster"
+      alt="Fourth Anniversary"
+      onclick="playVideo(this)"
+      data-video="https://drive.google.com/file/d/FILE_ID_4/preview">
+    <p class="caption">💌 Our Fourth Anniversary 💌</p>
+  </div>
+
+  <div class="video">
+    <img
+      src="images/5th.jpg"
+      class="video-poster"
+      alt="Fifth Anniversary"
+      onclick="playVideo(this)"
+      data-video="https://drive.google.com/file/d/FILE_ID_5/preview">
+    <p class="caption">💌 Our Fifth Anniversary 💌</p>
+  </div>
+
+  <div class="video">
+    <img
+      src="images/6th.jpg"
+      class="video-poster"
+      alt="Sixth Anniversary"
+      onclick="playVideo(this)"
+      data-video="https://drive.google.com/file/d/FILE_ID_6/preview">
+    <p class="caption">💌 Our Sixth Anniversary 💌</p>
+  </div>
+
+</div>
+
+<script>
+function playVideo(img) {
+  img.outerHTML = `
+    <iframe
+      src="${img.dataset.video}"
+      width="100%"
+      height="400"
+      allow="autoplay"
+      frameborder="0"
+      allowfullscreen>
+    </iframe>
+  `;
+}
+</script>
+    </div>
+  </main>
+</body>
+</html>

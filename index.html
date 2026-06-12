@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>log in</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <audio id="bg-music" loop>
+  <source src="images/2023.mp4" type="audio/mpeg">
+  </audio>
+
+  <img src="gifImage/valen.jpg" class="image" alt="bdy">
+  <div class="glass-container">
+    <h2>Login</h2>
+
+    <form id="loginForm">
+      <input type="text" id="username" placeholder="Username" required>
+      <input type="password" id="password" placeholder="Password" required>
+      <button type="submit">Sign In</button>
+    </form>
+
+  </div>
+
+  <script>
+    document.addEventListener("click", () => {
+  document.getElementById("bg-music").play();
+}, { once: true });
+
+document.getElementById("loginForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const user = document.getElementById("username").value;
+  const pass = document.getElementById("password").value;
+
+  const accounts = [
+    { username: "may", password: "11,2021", page: "main.html" },
+  ];
+
+  const match = accounts.find(
+    acc => acc.username === user && acc.password === pass
+  );
+
+  if (match) {
+    window.location.href = match.page;
+  } else {
+    alert("Incorrect username or password");
+  }
+});
+  </script>
+
+
+
+</body>
+</html>
