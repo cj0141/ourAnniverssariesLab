@@ -96,7 +96,7 @@
 function playVideo(img) {
   const viewUrl = img.dataset.video.replace('/preview', '/view');
 
-  img.outerHTML = `
+  img.parentElement.innerHTML = `
     <iframe
       src="${img.dataset.video}"
       width="100%"
@@ -105,8 +105,6 @@ function playVideo(img) {
       frameborder="0"
       allowfullscreen>
     </iframe>
-
-    <br>
 
     <a href="${viewUrl}" target="_blank" class="fullscreen-btn">
       ⛶ Open Full Screen
